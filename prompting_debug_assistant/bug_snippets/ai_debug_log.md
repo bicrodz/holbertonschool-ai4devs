@@ -1,11 +1,11 @@
 # AI Debug Log
 
 **AI assistant**: Claude (Anthropic).
-**Prompt used for every snippet**:
+**Prompt given by the task**:
 
 > This code throws an error / doesn't behave as expected. Can you identify and explain the issue and how to fix it?
 
-The full code of the snippet was pasted after the prompt. For `bug3.c`, `bug4.py` and `bug6.py` the compiler warning or the error message was included too. For `bug1.py`, `bug2.js` and `bug5.js` the printed output was included next to the expected output.
+Claude also wrote the snippets, so the diagnoses were not blind. They are based on the code and the output of each run, including the compiler warning for `bug3.c` and the error messages for `bug4.py` and `bug6.py`.
 
 ## Bug 1 – bug1.py
 **AI Diagnosis**: `range(len(values) - window)` only produces `len(values) - window` start positions (3 for 6 values and a window of 3). There are `len(values) - window + 1` possible windows, so the last one (`[25, 27, 26]`) is never processed.  
