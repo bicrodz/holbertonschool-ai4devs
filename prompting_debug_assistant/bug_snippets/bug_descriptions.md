@@ -28,4 +28,4 @@
 ## Bug 6 – bug6.py
 **Intended Behavior**: `count_vowels(text)` returns the number of vowels in a text, and `main` prints every word with its count.  
 **Issue Type**: Syntax error.  
-**Notes**: The `for` statement is missing the colon at the end of the line. Python stops before running anything with `SyntaxError: expected ':'`.
+**Notes**: The `for` statement is missing the colon at the end of the line. Python stops before running anything with a `SyntaxError` (`invalid syntax` on Python 3.9, `expected ':'` on Python 3.10+).
