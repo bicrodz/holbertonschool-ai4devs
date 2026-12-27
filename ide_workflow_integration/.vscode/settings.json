@@ -1,0 +1,20 @@
+{
+  "github.copilot.enable": {
+    "*": true,
+    "python": true,
+    "javascript": true,
+    "markdown": false,
+    "plaintext": false,
+    "scminput": false
+  },
+  "files.insertFinalNewline": true,
+  "[python]": {
+    "editor.inlineSuggest.enabled": true,
+    "editor.tabSize": 4,
+    "editor.rulers": [79]
+  },
+  "[javascript]": {
+    "editor.inlineSuggest.enabled": true,
+    "editor.tabSize": 2
+  }
+}

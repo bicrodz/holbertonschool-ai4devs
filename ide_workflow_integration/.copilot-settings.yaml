@@ -1,0 +1,33 @@
+# Summary of the AI rules of this project. The files that VS Code
+# and Copilot read are listed in "applied_by".
+assistant:
+  name: GitHub Copilot
+  plan: free
+  editor: VS Code
+
+languages:
+  python:
+    suggestions: true
+    style_guide: pycodestyle
+    max_line_length: 79
+    indentation: 4
+    docstrings: required
+    applied_by: .github/instructions/python.instructions.md
+  javascript:
+    suggestions: true
+    style_guide: semistandard
+    semicolons: true
+    quotes: single
+    indentation: 2
+    applied_by: .github/instructions/javascript.instructions.md
+  markdown:
+    suggestions: false
+  plaintext:
+    suggestions: false
+
+workflows:
+  code_review:
+    enabled: true
+    command: /code-review
+    focus_areas: [correctness, security, edge_cases, readability]
+    applied_by: .github/prompts/code-review.prompt.md
