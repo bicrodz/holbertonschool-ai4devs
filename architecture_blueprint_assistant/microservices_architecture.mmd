@@ -1,0 +1,24 @@
+graph TD
+  A[Frontend App] --> B[API Gateway]
+  B --> C[Auth Service]
+  B --> D[User Service]
+  B --> E[Ride Service]
+  B --> F[Matching Service]
+  B --> G[Payment Service]
+  B --> H[Carbon Service]
+  B --> I[Rating Service]
+  F -->|gets available rides| E
+  F -->|gets driver ratings| I
+  E -->|ride events| K[Message Broker]
+  G -->|payment events| K
+  K --> G
+  K --> H
+  K --> J[Notification Service]
+  C --> C1[(Auth DB)]
+  D --> D1[(User DB)]
+  E --> E1[(Ride DB)]
+  F --> F1[(Matching DB)]
+  G --> G1[(Payment DB)]
+  H --> H1[(Carbon DB)]
+  I --> I1[(Rating DB)]
+  J --> J1[(Notification DB)]
