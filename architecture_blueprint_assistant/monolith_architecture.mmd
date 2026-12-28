@@ -1,0 +1,12 @@
+graph TD
+  A[Frontend App] --> B[Backend Monolith]
+  B --> C[Authentication and User Module]
+  B --> D[Ride Matching Module]
+  B --> E[Payments Module]
+  B --> F[Carbon Tracking Module]
+  B --> G[Notification Module]
+  C --> H[(Database)]
+  D --> H
+  E --> H
+  F --> H
+  G --> H
