@@ -1,23 +1,19 @@
-# UI Concept - Task Manager
+# UI Concept - Expense Tracker
 
 ## Purpose
-Help users organize their daily tasks, see what is most important and finish their work on time.
+Help users record their daily expenses and understand where they spend their money.
 
 ## Users
-- **Students**: organize homework and projects by due date
-- **Workers**: plan their daily tasks and priorities
-- **Small teams**: assign tasks and see the progress of each person
+- **Individuals**: control personal expenses and stay within a monthly budget
+- **Families**: share and organize the expenses of the home
 
 ## Core Screens
-- **Dashboard**: summary with the tasks for today, late tasks and weekly progress
-- **Task Board**: tasks in three columns (To Do, In Progress and Done)
-- **Task Form**: fields for title, description, due date, priority and assigned person
-- **Task Details**: complete information of one task, with comments
+- **Dashboard**: total spent this month, budget left, chart by category and recent expenses
+- **Add Expense**: form with amount, category, date and note
+- **History**: list of expenses with search and filters by date and category
 
 ## Actions
-- Create, edit and delete a task
-- Move a task to another column
-- Set the priority and due date
-- Assign a task to a person
-- Search and filter tasks
-- Mark a task as done
+- Create, edit and delete an expense
+- View the total by month and by category
+- Set a monthly budget
+- Search and filter expenses
